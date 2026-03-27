@@ -209,18 +209,6 @@ Full interactive docs at `/docs` (Swagger UI).
 
 ---
 
-## 🤝 Contributing
-
-Contributions are welcome. Please open an issue first to discuss what you'd like to change.
-
-```bash
-git checkout -b feature/your-feature
-git commit -m "feat: your feature description"
-git push origin feature/your-feature
-```
-
----
-
 ## 📄 License
 
 MIT — see [LICENSE](LICENSE) for details.
