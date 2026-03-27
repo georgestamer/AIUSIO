@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+*.db
+
+# Node
+node_modules/
+dist/
+.env.local
+
+# Playwright
+playwright-report/
+
+# OS
+.DS_Store
