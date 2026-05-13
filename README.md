@@ -31,6 +31,16 @@ That's **2–3 hours per application**. AIUSIO reduces it to **minutes**.
 
 ---
 
+## 🎬 Demo
+
+<div align="center">
+
+  [Watch a Demo Video!](./assets/demo%20video.mp4)
+
+</div>
+
+---
+
 ## ✨ Features
 
 | Feature | Description |
